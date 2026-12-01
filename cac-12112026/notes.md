@@ -29,7 +29,7 @@
 
 - PEDR (qui subsiste pour IUF et hospitalo-universitaires) : désormais mensualisée (comme RIPEC3)
 - santé durable : signature de la charte d'Okanagan ; nécessité remontées par élus de répondre rapidement à des revendications basiques (ex : lieu de vie à Carlone) 
-- infos spécifiques santé doctorants (enquête organisée par élus doctorants) : voir synthèse des résultats ; préoccupations partagées plus généralement par étudiants (médecine et autres) -> question des moyens
+- infos spécifiques santé doctorants (enquête organisée par élus doctorants) : voir [synthèse des résultats](doc-sante.pdf) ; préoccupations partagées plus généralement par étudiants (médecine et autres) -> question des moyens
 - RUE (Relations Univ. Entreprises), implication sur stages / alternances / thèses CIFRE (voir https://univ-cotedazur.fr/relations-entreprises-4)
 - accréditations : infirmiers (IFSI), sages-femmes (maïeutique)
 - cadrage éméritat (PR) / honorariat (MC) : membre, rapporteur mais pas président jury de thèse (4 à 8 membres) ; finir encadrement thèses commencées OK, pas commencer une nouvelle thèse ; possibilité d'enseigner à titre gracieux (ou en étant rémunéré si c'est dans une autre université que celle d'origine - à vérifier)
