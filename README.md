@@ -56,6 +56,8 @@
 
 [Séance du 23 janvier 2025](cac-23012025/notes.md)
 
+[Séance du 13 février 2025](cac-13022025/notes.md)
+
 [Séance du 13 mars 2025](cac-13032025/notes.md)
 
 [Séance du 27 mars 2025](cac-27032025/notes.md)
@@ -87,6 +89,8 @@
 [Séance du 18 juin 2026](cac-18062026/notes.md)
 
 [Séance du 22 octobre 2026](cac-22102026/notes.md)
+
+[Séance du 12 novembre 2026](cac-12112026/notes.md)
 
 [Séance du 26 novembre 2026](cac-26112026/notes.md)
 
